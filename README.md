@@ -7,3 +7,4 @@
 
 ## Current Status
 Just getting started. Watch this space.
+- Phase 1 complete: Git, GitHub, and VS Code are all configured.
